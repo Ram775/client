@@ -10,7 +10,7 @@ import {
   AlertTriangle,
 } from "lucide-react";
 
-const API = "http://127.0.0.1:4000";
+const API = import.meta.env.VITE_API_URL || "http://127.0.0.1:4000";
 const initialHeaders = '{\n  "Accept": "application/json"\n}';
 
 export default function App() {
